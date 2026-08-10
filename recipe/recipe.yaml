@@ -1,6 +1,6 @@
 context:
   name: "rgtlib"
-  version: "1.1.7"
+  version: "1.1.8"
   python_min: "3.12"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 87505b4d676e8e0a7f8a573f4a65b1f1dbfe785e0d73c93237494aadd385a685
+  sha256: 8fb27d0c458d8ef45bddf2dffd98d38618b0b78f751dc3d60ae442776cfabed0
 
 build:
   noarch: python
@@ -34,7 +34,8 @@ requirements:
     - py-opencv >=4.12.0
     - pillow >=11.3.0
     - pyside6 >=6.9.2
-    - sgtlib >=3.7.5
+    - sgtlib >=3.8.5
+    - pyamg >=5.3.0
 
 tests:
   - python:
