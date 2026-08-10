@@ -1,7 +1,7 @@
 context:
   name: "rgtlib"
-  version: "1.1.7"
-  python_min: "3.12"
+  version: "1.1.9"
+  python_min: "3.14"
 
 package:
   name: ${{ name|lower }}
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 87505b4d676e8e0a7f8a573f4a65b1f1dbfe785e0d73c93237494aadd385a685
+  sha256: 885dc18629949bddaa459b82f699a5c1754520d87b4bd740379aa83f43651277
 
 build:
   noarch: python
@@ -27,14 +27,15 @@ requirements:
     - pip
   run:
     - python >=${{ python_min }}
-    - numpy >=2.2.6
-    - pandas >=2.3.2
-    - scipy >=1.16.2
-    - matplotlib-base >=3.10.6
-    - py-opencv >=4.12.0
-    - pillow >=11.3.0
-    - pyside6 >=6.9.2
-    - sgtlib >=3.7.5
+    - numpy >=2.4.6
+    - pandas >=3.0.3
+    - scipy >=1.17.1
+    - matplotlib-base >=3.10.9
+    - opencv >=4.13.0
+    - pillow >=12.2.0
+    - pyside6 >=6.11.1
+    - sgtlib >=3.8.5
+    - pyamg >=5.3.0
 
 tests:
   - python:
